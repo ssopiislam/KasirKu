@@ -1,56 +1,132 @@
-# Welcome to your Expo app 👋
+# 🛒 KasirKu — Aplikasi Kasir Digital
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+**KasirKu** adalah aplikasi kasir digital berbasis mobile yang dibuat menggunakan React Native dan Expo. Aplikasi ini membantu pengguna mengelola produk, melakukan pemesanan, mencatat pembayaran, dan melihat riwayat transaksi.
 
-## Get started
+## ✨ Fitur Aplikasi
 
-1. Install dependencies
+- **Login dan Register** — Halaman masuk dan pendaftaran pengguna.
+- **Manajemen Kategori** — Menambahkan dan mengelola kategori produk.
+- **Manajemen Produk** — Menambah, mengedit, dan menghapus produk beserta harga dan stok.
+- **Pemesanan Produk** — Memilih produk berdasarkan kategori dan menentukan jumlah pesanan.
+- **Keranjang** — Melihat, mengubah jumlah, dan menghapus pesanan.
+- **Pembayaran Tunai** — Menyelesaikan transaksi dengan metode tunai.
+- **Pembayaran QRIS** — Simulasi alur pembayaran QRIS dan pengambilan foto bukti pembayaran.
+- **Riwayat Transaksi** — Melihat transaksi yang sudah tersimpan.
 
-   ```bash
-   npm install
-   ```
+## 🛠️ Teknologi yang Digunakan
 
-2. Start the app
+- React Native
+- Expo
+- TypeScript
+- Expo Router
+- AsyncStorage
+- Expo Image Picker
+- Expo File System
 
-   ```bash
-   npx expo start
-   ```
+## 📋 Persiapan Sebelum Menjalankan Aplikasi
 
-In the output, you'll find options to open the app in a
+Pastikan laptop sudah memiliki:
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+1. **Node.js** — https://nodejs.org/
+2. **Git** — https://git-scm.com/
+3. **Visual Studio Code** — https://code.visualstudio.com/
+4. **Expo Go** — Instal melalui App Store atau Google Play pada HP.
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+## 🚀 Cara Menjalankan Aplikasi
 
-## Get a fresh project
+Ikuti langkah-langkah berikut secara berurutan.
 
-When you're ready, run:
+### 1. Clone Repository
+
+Buka terminal atau CMD, kemudian jalankan:
 
 ```bash
-npm run reset-project
+git clone https://github.com/ssopiislam/KasirKu.git
 ```
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+### 2. Masuk ke Folder Project
 
-### Other setup steps
+```bash
+cd KasirKu
+```
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+### 3. Buka Project di VS Code
 
-## Learn more
+```bash
+code .
+```
 
-To learn more about developing your project with Expo, look at the following resources:
+Jika perintah `code .` tidak bisa digunakan, buka VS Code secara manual, lalu pilih **File → Open Folder** dan pilih folder KasirKu.
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+### 4. Install Dependencies
 
-## Join the community
+Buka terminal di VS Code dengan memilih **Terminal → New Terminal**.
 
-Join our community of developers creating universal apps.
+Kemudian jalankan:
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+```bash
+npm install
+```
+
+Tunggu sampai proses instalasi selesai.
+
+### 5. Jalankan Aplikasi
+
+Ketik perintah:
+
+```bash
+npx expo start
+```
+
+Tunggu sampai Expo menampilkan QR Code di terminal.
+
+### 6. Buka Aplikasi di HP
+
+1. Pastikan laptop dan HP terhubung ke jaringan Wi-Fi yang sama.
+2. Buka aplikasi Expo Go di HP.
+3. Scan QR Code yang muncul di terminal VS Code.
+4. Tunggu proses loading sampai aplikasi KasirKu terbuka.
+
+**Catatan:** Jika koneksi LAN bermasalah, hentikan server dengan `Ctrl + C`, kemudian jalankan:
+
+```bash
+npx expo start --tunnel
+```
+
+Scan QR Code yang baru muncul.
+
+## 📱 Alur Penggunaan Aplikasi
+
+1. Buka aplikasi KasirKu.
+2. Login atau lakukan pendaftaran.
+3. Masuk ke halaman Beranda.
+4. Tambahkan kategori melalui menu Kategori.
+5. Tambahkan produk melalui menu Produk.
+6. Pilih produk berdasarkan kategori.
+7. Masukkan produk ke Keranjang.
+8. Pilih metode pembayaran Tunai atau QRIS.
+9. Selesaikan proses pembayaran.
+10. Lihat transaksi yang sudah tersimpan melalui Riwayat Transaksi.
+
+## ⚠️ Catatan Penting
+
+- Data kategori, produk, keranjang, dan transaksi disimpan menggunakan AsyncStorage pada perangkat.
+- Data yang tersimpan bersifat lokal dan tidak otomatis tersinkronisasi antarperangkat.
+- QRIS pada versi ini masih berupa tampilan contoh atau simulasi, bukan sistem pembayaran QRIS sungguhan.
+- Foto bukti pembayaran QRIS disimpan pada penyimpanan aplikasi.
+
+## 👩‍💻 Developer
+
+**Nama Project:** KasirKu  
+**Platform:** Mobile Application  
+**Repository:** https://github.com/ssopiislam/KasirKu
+
+---
+
+Terima kasih sudah mengunjungi repository KasirKu! 💚
+
+3. Upload README terbaru ke GitHub
+Setelah file disimpan (Ctrl + S), buka terminal VS Code dan jalankan:
+git add README.md
+git commit -m "Add project documentation"
+git push
